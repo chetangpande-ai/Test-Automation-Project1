@@ -1,0 +1,30 @@
+{
+  "existingUser": {
+    "id": 1,
+    "name": "Leanne Graham",
+    "username": "Bret",
+    "email": "Sincere@april.biz"
+  },
+  "newUser": {
+    "name": "Aarav Mehta",
+    "username": "aarav.mehta",
+    "email": "aarav.mehta@example.com",
+    "phone": "9999999999",
+    "website": "aarav.example.com"
+  },
+  "updatedUser": {
+    "id": 1,
+    "name": "Aarav Mehta Updated",
+    "username": "aarav.updated",
+    "email": "aarav.updated@example.com",
+    "phone": "8888888888",
+    "website": "updated.example.com"
+  },
+  "emailPatch": {
+    "id": 1,
+    "email": "patched.user@example.com"
+  },
+  "deleteUser": {
+    "id": 1
+  }
+}

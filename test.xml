@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="User Management Automation Suite" verbose="1" parallel="none">
+    <listeners>
+        <listener class-name="com.chetanpande.automation.listeners.TestListener"/>
+    </listeners>
+
+    <test name="API Tests">
+        <groups>
+            <run>
+                <include name="api"/>
+                <include name="crud"/>
+                <include name="user-management"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.chetanpande.automation.tests.api"/>
+        </packages>
+    </test>
+</suite>
