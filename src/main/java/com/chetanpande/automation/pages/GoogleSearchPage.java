@@ -21,6 +21,12 @@ public class GoogleSearchPage {
     @FindBy(css = "div.g .yuRUbf a")
     private WebElement firstSearchResult;
 
+    @FindBy(css = "div.FPdoLc input[name='btnI']")
+    private WebElement feelingLuckyButton;
+
+    @FindBy(css = "#islmp img")
+    private WebElement randomImage;
+
     public GoogleSearchPage(WebDriver driver) {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
@@ -38,9 +44,14 @@ public class GoogleSearchPage {
         searchInput.sendKeys(Keys.ENTER);
     }
 
-    public void clickFirstSearchResult() {
-        wait.until(ExpectedConditions.elementToBeClickable(firstSearchResult));
-        firstSearchResult.click();
+    public void clickFeelingLuckyButton() {
+        wait.until(ExpectedConditions.elementToBeClickable(feelingLuckyButton));
+        feelingLuckyButton.click();
+    }
+
+    public void selectRandomImage() {
+        wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector("#islmp img")));
+        randomImage.click();
     }
 
     public String getPageTitle() {
