@@ -1,0 +1,25 @@
+{
+  "existingPost": {
+    "id": 1,
+    "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+    "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+  },
+  "newPost": {
+    "title": "New Product Title",
+    "body": "Product description details",
+    "userId": 1
+  },
+  "updatedPost": {
+    "id": 1,
+    "title": "Updated Product Title",
+    "body": "Updated product description",
+    "userId": 1
+  },
+  "titlePatch": {
+    "id": 1,
+    "title": "Patched Product Title"
+  },
+  "deletePost": {
+    "id": 1
+  }
+}
